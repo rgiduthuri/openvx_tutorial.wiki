@@ -1,9 +1,29 @@
 # Khronos OpenVX Tutorial Material
 
+## Electronic Imaging 2017
+Upcoming half-day short course [EI19: OpenVX: A Standard API for Accelerating Computer Vision](http://www.imaging.org/site/IST/Conferences/EI_2017/Short_Courses/IST/Conferences/EI_2017/Short_Courses.aspx) on Sunday, January 29, 2017.
+
 ## SIGGRAPH ASIA 2016
-Course agenda and slides for OpenVX course titled "OpenVX: a Framework for Accelerating Computer Vision" on December 7, 2016.
+Agenda and slides from the half-day [Course: OpenVX: a Framework for Accelerating Computer Vision](https://sa2016.siggraph.org/cn/attendees/courses?view=session&sid=101) on December 7, 2016.
   1. OpenVX ecosystem overview ([pdf](https://goo.gl/0udqwF) | [pptx](https://goo.gl/WKCKDu))
   2. Hands-on programming session ([pdf](https://goo.gl/vkY2XM)  | [pptx](https://goo.gl/thvQ73))
   3. Brief overview of new features in OpenVX 1.1 ([pdf](https://goo.gl/DeFsKr) | [pptx](https://goo.gl/1V2GJN))
      - OpenVX Neural Networks extension
      - OpenVX Import/Export extension
+
+## Embedded Vision Summit 2016
+Agenda, slides, and video from the full-day [Khronos OpenVX Tutorial](https://www.khronos.org/news/events/2016-embedded-vision-summit) on May 4, 2016.
+  1. OpenVX ecosystem overview ([pdf](https://www.khronos.org/assets/uploads/developers/library/2016-embedded-vision-summit/T1_OpenVX_Ecosystem.pdf) | [video](https://www.youtube.com/watch?v=JZZCNcfIqqs&index=1&list=PLYO7XTAX41FP01wTyWfwiNW3xq9IDRAnO))
+  2. Introduction to OpenVX and Exercise #1 ([pdf](https://www.khronos.org/assets/uploads/developers/library/2016-embedded-vision-summit/T2_OpenVX_Step1_Introduction.pdf) | [video](https://www.youtube.com/watch?v=vw_NIunEjkQ))
+  3. OpenVX Graphs and Exercise #2 ([pdf](https://www.khronos.org/assets/uploads/developers/library/2016-embedded-vision-summit/T3_OpenVX_Step2_Graphs.pdf) | [video](https://www.youtube.com/watch?v=2uj2oDeSb5E))
+  4. Avoiding copies: images created from handle and ROI ([pdf](https://www.khronos.org/assets/uploads/developers/library/2016-embedded-vision-summit/T4_OpenVX_Step3_Efficient_IO.pdf) | [video](https://www.youtube.com/watch?v=KdZoowrS_GU))
+  5. OpenVX User Kernels and Exercise#3 ([pdf](https://www.khronos.org/assets/uploads/developers/library/2016-embedded-vision-summit/T5_OpenVX_Step4_User_Kernels.pdf) | [video](https://youtu.be/KdZoowrS_GU?t=1330))
+  6. Welcome to the Era of Machines That See ([pdf](https://www.khronos.org/assets/uploads/developers/library/2016-embedded-vision-summit/V1_Bier_Khronos_distribute.pdf) | [video](https://www.youtube.com/watch?v=zJF-JQH5zBk))
+  7. OpenVX 1.1: Summary of deltas from OpenVX 1.0.1 ([pdf](https://www.khronos.org/assets/uploads/developers/library/2016-embedded-vision-summit/T6_OpenVX_Spec1.1_Changes.pdf) | [video](https://www.youtube.com/watch?v=AihUXwGLzmw))
+  8. NVIDIA VisionWorks ([pdf](https://www.khronos.org/assets/uploads/developers/library/2016-embedded-vision-summit/V2_VisionWorks_OpenVX_tutorial.pdf) | [video](https://www.youtube.com/watch?v=4_-RLmKYubc))
+  9. AMD OpenVX -- open-source on GitHub ([pdf](http://ewh.ieee.org/r6/scv/sps/openvx-material/OpenVX-Tutorial-Slides-EVS2016/V4_AMD_OpenVX_EVS16.pdf) | [video](https://www.youtube.com/watch?v=0qaMU_6Dv4o))
+  10. Imagination OpenVX and OpenCL - User Nodes ([pdf](https://www.khronos.org/assets/uploads/developers/library/2016-embedded-vision-summit/V3_Imagination_OpenVX_User_Nodes_1.0.pdf) | [video](https://www.youtube.com/watch?v=o-lcyl3dGqc))
+  11. Synopsys experience with OpenVX for Face Tracking ([pdf](https://www.khronos.org/assets/uploads/developers/library/2016-embedded-vision-summit/V5_Synopsys_Paulin_Khronos.pdf) | [video](https://www.youtube.com/watch?v=o-lcyl3dGqc))
+
+## Santa Clara Valley IEEE Signal Processing Society Chapter 2016
+Refer to [OpenVX: A Framework for Accelerating Computer Vision [April 1, 2016]](https://ewh.ieee.org/r6/scv/sps/20160401Abstract.html) for the slides and other material from this half-day tutorial.
