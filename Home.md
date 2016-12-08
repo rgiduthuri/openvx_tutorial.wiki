@@ -29,7 +29,7 @@ Agenda, slides, and video from the full-day [Khronos OpenVX Tutorial](https://ww
 Refer to [OpenVX: A Framework for Accelerating Computer Vision](https://ewh.ieee.org/r6/scv/sps/20160401Abstract.html) for the slides and other material from this half-day tutorial on April 1, 2016.
 
 ## Electronic Imaging 2016
-Half-day short course [EI11: OpenVX: A framework for accelerating computer vision](http://www.imaging.org/ist/conferences/ei2016/short-courses.cfm#EI11) on February 14, 2016.
+Half-day short course [EI11: OpenVX: A framework for accelerating computer vision](https://www.khronos.org/news/events/openvx-a-framework-for-accelerating-computer-vision) on February 14, 2016.
 
 ## CVPR 2015
 Half-day tutorial [OpenVX: a framework for accelerating computer vision](https://www.khronos.org/news/events/cvpr-computer-vision-openvx-tutorial) on June 7, 2015.
