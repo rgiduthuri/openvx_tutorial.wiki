@@ -2,6 +2,11 @@
 
 ## Electronic Imaging 2017
 Upcoming half-day short course [EI19: OpenVX: A Standard API for Accelerating Computer Vision](http://www.imaging.org/site/IST/Conferences/EI_2017/Short_Courses/IST/Conferences/EI_2017/Short_Courses.aspx) on Sunday, January 29, 2017.
+  1. OpenVX ecosystem overview ([pdf](https://goo.gl/DjMjia) | [pptx](https://goo.gl/9oEW4G))
+  2. Hands-on programming session #1 - graphs ([pdf](https://goo.gl/CAY7bp)  | [pptx](https://goo.gl/wCFy9p))
+  3. Brief overview of new features in OpenVX 1.1 ([pdf](https://goo.gl/ZtZI6s) | [pptx](https://goo.gl/MoUaj9))
+  4. Hands-on programming session #2 - user kernels ([pdf](https://goo.gl/ryVPOn)  | [pptx](https://goo.gl/t28plb))
+  5. Virtual machine [Ubuntu-64-OpenVX.zip](https://goo.gl/xAwIZE) (2 GB)
 
 ## SIGGRAPH ASIA 2016
 Agenda and slides from the half-day [Course: OpenVX: a Framework for Accelerating Computer Vision](https://sa2016.siggraph.org/cn/attendees/courses?view=session&sid=101) on December 7, 2016.
