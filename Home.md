@@ -1,7 +1,5 @@
 # Khronos OpenVX Tutorial Material
 
-![OpenVX](https://goo.gl/P7AGBi)
-
 ## Electronic Imaging 2017
 Upcoming half-day short course [EI19: OpenVX: A Standard API for Accelerating Computer Vision](http://www.imaging.org/site/IST/Conferences/EI_2017/Short_Courses/IST/Conferences/EI_2017/Short_Courses.aspx) on Sunday, January 29, 2017.
   1. OpenVX ecosystem overview ([pdf](https://goo.gl/DjMjia) | [pptx](https://goo.gl/9oEW4G))
