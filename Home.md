@@ -1,7 +1,7 @@
 # Khronos OpenVX Tutorial Material
 
 ## Electronic Imaging 2017
-Upcoming half-day short course [EI19: OpenVX: A Standard API for Accelerating Computer Vision](http://www.imaging.org/site/IST/Conferences/EI_2017/Short_Courses/IST/Conferences/EI_2017/Short_Courses.aspx) on Sunday, January 29, 2017.
+Agenda and slides from half-day short course [EI19: OpenVX: A Standard API for Accelerating Computer Vision](http://www.imaging.org/site/IST/Conferences/EI_2017/Short_Courses/IST/Conferences/EI_2017/Short_Courses.aspx) on Sunday, January 29, 2017.
   1. OpenVX ecosystem overview ([pdf](https://goo.gl/DjMjia) | [pptx](https://goo.gl/9oEW4G))
   2. Hands-on programming session #1 - graphs ([pdf](https://goo.gl/CAY7bp)  | [pptx](https://goo.gl/wCFy9p))
   3. Brief overview of new features in OpenVX 1.1 ([pdf](https://goo.gl/ZtZI6s) | [pptx](https://goo.gl/MoUaj9))
