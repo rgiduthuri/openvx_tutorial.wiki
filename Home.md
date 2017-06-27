@@ -5,7 +5,7 @@ Agenda, slides, and video from the full-day [Khronos OpenVX Tutorial](https://ww
   1. [Presentations](https://www.khronos.org/developers/library/2017-embedded-vision-summit)
   2. [OpenVX Tutorial Videos](https://www.youtube.com/playlist?list=PLYO7XTAX41FNa6YmFSLmwl28Mjnoa6Q33)
 
-Use this github repository for basic introductory exercises. The exercises covered by the above links require basic understanding of OpenVX, so I suggest going through the exercises in this repo before attempting exercises in the above videos.
+Use the [openvx_tutorial](https://github.com/rgiduthuri/openvx_tutorial) github repository for basic introductory exercises. The exercises covered by the above links require basic understanding of OpenVX, so I suggest going through the exercises in this repo before attempting exercises in the above videos.
 
 ## Electronic Imaging 2017
 Agenda and slides from half-day short course [EI19: OpenVX: A Standard API for Accelerating Computer Vision](http://www.imaging.org/site/IST/Conferences/EI_2017/Short_Courses/IST/Conferences/EI_2017/Short_Courses.aspx) on Sunday, January 29, 2017.
