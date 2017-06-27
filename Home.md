@@ -1,7 +1,7 @@
 # Khronos OpenVX Tutorial Material
 
 ## Embedded Vision Summit 2017
-Agenda, slides, and video from the full-day [Khronos OpenVX Tutorial](https://www.khronos.org/news/events/2016-embedded-vision-summit) on May 3, 2017.
+Agenda, slides, and video from the full-day [Khronos OpenVX Tutorial](https://www.khronos.org/news/events/2017-embedded-vision-summit) on May 3, 2017.
   1. [Presentations](https://www.khronos.org/developers/library/2017-embedded-vision-summit)
   2. [OpenVX Tutorial Videos](https://www.youtube.com/playlist?list=PLYO7XTAX41FNa6YmFSLmwl28Mjnoa6Q33)
 
