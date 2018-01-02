@@ -1,5 +1,29 @@
 # Khronos OpenVX Tutorial Material
 
+## Embedded Systems Conference 2017
+Slides for this 2-hour tutorial on December 5, 2017.
+- [Standards for Neural Networks Acceleration and Deployment](https://www.khronos.org/developers/library/2017-esc-silicon-valley)
+
+## ARC Processor Summit 2017
+Slides for this 30 min talk on September 26, 2017.
+- [New Emerging Standards for Embedded Vision](https://www.khronos.org/developers/library/2017-arc-processor-summit)
+
+## Khronos Webinar 2017
+Slides and video from the [OpenVX 1.2 Overview](https://www.khronos.org/news/events/webinar-openvx-1.2-overview) webinar on September 14, 2017.
+- [Presentations](https://www.khronos.org/assets/uploads/developers/library/2017-openvx-12-overview/Khronos-OpenVX-Webinar_Sep2017.pdf)
+- [Video](https://youtu.be/35F2D660hYQ)
+
+## ARC Processor Summit 2017
+Slides for this 30 min talk on September 26, 2017.
+- [New Emerging Standards for Embedded Vision](https://www.khronos.org/developers/library/2017-arc-processor-summit)
+
+## IEEE Santa Clara Valley 2017
+Slides for this 60 min talk on August 31, 2017.
+- [Khronos Standards for Neural Network Acceleration and Deployment](https://www.khronos.org/news/events/2017-khronos-standards-for-neural-network-acceleration-and-deployment)
+
+## SIGGRAPH 2017
+Khronos BOF: Refer to [OpenVX, NNEF, OpenCL and SYCL](https://www.khronos.org/developers/library/2017-siggraph) for slides and videos.
+
 ## Embedded Vision Summit 2017
 Agenda, slides, and video from the full-day [Khronos OpenVX Tutorial](https://www.khronos.org/news/events/2017-embedded-vision-summit) on May 3, 2017.
   1. [Presentations](https://www.khronos.org/developers/library/2017-embedded-vision-summit)
