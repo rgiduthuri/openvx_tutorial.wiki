@@ -1,5 +1,12 @@
 # Khronos OpenVX Tutorial Material
 
+## Electronic Imaging 2018
+Half-day short course [EI03: Optimizing Computer Vision and Neural Network Applications using OpenVX](http://www.imaging.org/site/IST/IST/Conferences/EI/EI_2018/Short_Courses.aspx#EI03) on Sunday, January 28, 2018.
+  1. An Overview of Computer Vision and Neural Network Standards
+  2. Building an OpenVX Application – Introductory Tutorial Session
+  3. Building a Neural Network Application
+  4. Virtual machine [Ubuntu-64-OpenVX.zip](https://goo.gl/oTn5PH) (2 GB)
+
 ## Embedded Systems Conference 2017
 Slides for this 2-hour tutorial on December 5, 2017.
 - [Standards for Neural Networks Acceleration and Deployment](https://www.khronos.org/developers/library/2017-esc-silicon-valley)
