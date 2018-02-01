@@ -2,10 +2,9 @@
 
 ## Electronic Imaging 2018
 Half-day short course [EI03: Optimizing Computer Vision and Neural Network Applications using OpenVX](http://www.imaging.org/site/IST/IST/Conferences/EI/EI_2018/Short_Courses.aspx#EI03) on Sunday, January 28, 2018.
-  1. An Overview of Computer Vision and Neural Network Standards
-  2. Building an OpenVX Application – Introductory Tutorial Session
-  3. Building a Neural Network Application
-  4. Virtual machine [Ubuntu-64-OpenVX.zip](https://goo.gl/YfcTLh) (2 GB)
+  1. An Overview of Computer Vision and Neural Network Standards ([pdf](http://bit.ly/2BH0hyP))
+  2. Building an OpenVX Application – Introductory Tutorial Session ([pdf](http://bit.ly/2DQ3ZYS)) ([Setup-Instructions](http://bit.ly/2ns9SoI)|[Ubuntu-64-OpenVX.zip](https://goo.gl/YfcTLh))
+  3. Building a Neural Network Inference Application ([pdf](http://bit.ly/2GBB5xk))
 
 ## Embedded Systems Conference 2017
 Slides for this 2-hour tutorial on December 5, 2017.
